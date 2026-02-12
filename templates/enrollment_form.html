@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="form-card">
+    <h3 class="form-title">Enroll Student</h3>
+
+    <form method="post">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <div class="text-center mt-4">
+            <button type="submit" class="btn btn-primary px-4">
+                Save Enrollment
+            </button>
+        </div>
+    </form>
+</div>
+
+{% endblock %}
